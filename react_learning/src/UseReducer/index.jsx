@@ -15,7 +15,6 @@ const booksData = [
 
 const BookList = () => {
 
-
     const [bookState, dispatch] = useReducer(reducer, {
         books: booksData,
         modalText:"",
