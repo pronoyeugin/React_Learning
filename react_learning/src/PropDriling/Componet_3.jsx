@@ -1,10 +1,10 @@
 import React from 'react'
 import Component_4 from './Componet_4';
 
-const Componet_3 = ({user}) => {
+const Componet_3 = () => {
   return (
     <div>
-      <Component_4 user={user} />
+      <Component_4  />
     </div>
   )
 }
