@@ -49,6 +49,7 @@ import UserForm from './RefExample/UserForm';
 import UserForm2 from './UseRefExample/UserForm'
 import UseReducer from './UseReducer/index';
 import PropDriling from './PropDriling/Componet_1';
+import UserManagmentApp from './UserManagmentApp/index'
 
 
 
@@ -258,7 +259,9 @@ function App() {
           <PropDriling />
       </div>
 
-      <div className="component-section"></div>
+      <div className="component-section">
+          <UserManagmentApp />  
+      </div>
 
       <div className="component-section"></div>
 
