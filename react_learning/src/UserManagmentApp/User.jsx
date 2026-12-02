@@ -3,13 +3,12 @@ import { UsersContextApi } from './UseContextHook/UserContextApi'
 
 
 const User = ({user}) => {
-    const {users, setUsers} = useContext (UsersContextApi);
+    const {deleteUser} = useContext (UsersContextApi);
 
     const {id, username} = user;
 
-    function handleDelete() {
-        const filteredUsers = users.filter((user) => user.id !== id)
-        setUsers(filteredUsers)
+    function handleDelete(id) {
+        deleteUser(id);
     }
 
     return (

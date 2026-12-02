@@ -1,18 +1,25 @@
-import React, {useState} from 'react'
+import React, {useReducer} from 'react'
 import { createContext } from "react";
+import { initialState, reducer } from "../../Reducer/userReducer"; 
 
  export const UsersContextApi = createContext({});
 
  const UserProvider = ({children}) => {
 
-     const [users, setUsers] = useState ([
-        {id: 1, username: "Pronoy Eugin"},
-        {id: 2, username: "John Doe"}
-    ])
+    const [state, dispatch] = useReducer(reducer, initialState);
 
-    return <UsersContextApi.Provider value={{users, setUsers }}>
-                {children}
-            </UsersContextApi.Provider>
+    const value = {users: state.users, 
+        addUser: (newUser) => {
+            dispatch({type: 'ADD_USER', payload: newUser});
+        },
+        deleteUser: (id) => {
+            dispatch({ type: 'DELETE_USER', payload: id }); 
+        }
+    }
+
+    return  <UsersContextApi.Provider value={value}>
+        {children}
+    </UsersContextApi.Provider>
 
 }
 

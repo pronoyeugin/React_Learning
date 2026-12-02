@@ -3,7 +3,7 @@ import {useContextCustom} from './UseContextHook/useContextCustom'
 
 
 const NewUser = () => {
-    const {setUsers} = useContextCustom();
+    const { addUser } = useContextCustom();
     const [username, setUserName] = useState("");
 
 
@@ -15,7 +15,7 @@ const NewUser = () => {
     const handleSubmit = (e) => {
         e.preventDefault();
         const newUser = {id: new Date().getTime().toString(),  username:username};
-        setUsers(prevUsers => [...prevUsers, newUser ])
+        addUser(newUser);
         setUserName("");
     }
 
