@@ -55,6 +55,7 @@ import Home from './Pages/Home';
 import Contact from './Pages/Contact';
 import Blogs from './Pages/Blogs';
 import Error from './Pages/Error';
+import Navbar from './components/Navbar';
 
 
 
@@ -270,6 +271,7 @@ function App() {
 
       <div className="component-section">
         <BrowserRouter>
+            <Navbar />
             <Routes>
                 <Route path="/home" element={<Home />}/>
                 <Route path="/contact" element={<Contact />}/>
