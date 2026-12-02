@@ -50,6 +50,11 @@ import UserForm2 from './UseRefExample/UserForm'
 import UseReducer from './UseReducer/index';
 import PropDriling from './PropDriling/Componet_1';
 import UserManagmentApp from './UserManagmentApp/index'
+import {BrowserRouter, Routes, Route} from 'react-router-dom';
+import Home from './Pages/Home';
+import Contact from './Pages/Contact';
+import Blogs from './Pages/Blogs';
+import Error from './Pages/Error';
 
 
 
@@ -263,7 +268,16 @@ function App() {
           <UserManagmentApp />  
       </div>
 
-      <div className="component-section"></div>
+      <div className="component-section">
+        <BrowserRouter>
+            <Routes>
+                <Route path="/home" element={<Home />}/>
+                <Route path="/contact" element={<Contact />}/>
+                <Route path="/blogs" element={<Blogs />}/>
+                <Route path="*" element={<Error />}/>
+            </Routes>
+        </BrowserRouter>
+      </div>
 
     </>
   );
