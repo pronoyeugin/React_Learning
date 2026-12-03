@@ -31,7 +31,7 @@ const Blogs = () => {
               <article key={id}>
                 <h4>{title}</h4>
                 <p>{truncateString(body, 100)}</p>
-                <Link to={title}>Learn More</Link>
+                <Link to={title} state={{id, title, body}}>Learn More</Link>
               </article>
             );
           })}
