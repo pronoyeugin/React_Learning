@@ -57,6 +57,7 @@ import Blogs from './Pages/Blogs';
 import Error from './Pages/Error';
 import Navbar from './components/Navbar';
 import Blog from './Pages/Blog';
+import User from './Pages/User';
 
 
 
@@ -280,6 +281,7 @@ function App() {
                 <Route path="/blogs/:title" element={<Blog />}/>
                 <Route path="/blogs" element={<Blogs />}/>
                 <Route path="*" element={<Error />}/>
+                <Route path="/user" element={<User />}/>
             </Routes>
         </BrowserRouter>
       </div>
