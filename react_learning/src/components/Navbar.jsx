@@ -5,7 +5,7 @@ const Navbar = () => {
   return (
     <>
         <nav>
-            <NavLink to="/" className="navlink" >Home</NavLink>
+            <NavLink to="/home" className="navlink" >Home</NavLink>
             <NavLink to="/contact" className="navlink" >Contact</NavLink>
             <NavLink to="/blogs" className="navlink" >Blogs</NavLink>
         </nav>

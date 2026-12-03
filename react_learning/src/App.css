@@ -536,3 +536,29 @@ nav{
 nav .active{
   color:orange;
 }
+
+section{
+  display:grid;
+  grid-gap:1rem;
+}
+article{
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+@media (max-width: 768px) {
+  section{
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+  section{
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1025px) {
+  section{  
+    grid-template-columns: 1fr 1fr 1fr;
+  }
+} 

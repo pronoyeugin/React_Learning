@@ -56,6 +56,7 @@ import Contact from './Pages/Contact';
 import Blogs from './Pages/Blogs';
 import Error from './Pages/Error';
 import Navbar from './components/Navbar';
+import Blog from './Pages/Blog';
 
 
 
@@ -275,6 +276,7 @@ function App() {
             <Routes>
                 <Route path="/home" element={<Home />}/>
                 <Route path="/contact" element={<Contact />}/>
+                <Route path="/blogs/:title" element={<Blog />}/>
                 <Route path="/blogs" element={<Blogs />}/>
                 <Route path="*" element={<Error />}/>
             </Routes>
