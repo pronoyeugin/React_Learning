@@ -50,14 +50,7 @@ import UserForm2 from './UseRefExample/UserForm'
 import UseReducer from './UseReducer/index';
 import PropDriling from './PropDriling/Componet_1';
 import UserManagmentApp from './UserManagmentApp/index'
-import {BrowserRouter, Routes, Route} from 'react-router-dom';
-import Home from './Pages/Home';
-import Contact from './Pages/Contact';
-import Blogs from './Pages/Blogs';
-import Error from './Pages/Error';
-import Navbar from './components/Navbar';
-import Blog from './Pages/Blog';
-import User from './Pages/User';
+import Index from './Pages';
 
 
 
@@ -273,17 +266,7 @@ function App() {
 
       <div className="component-section">
         <h5>React Routing</h5>
-        <BrowserRouter>
-            <Navbar />
-            <Routes>
-                <Route path="/home" element={<Home />}/>
-                <Route path="/contact" element={<Contact />}/>
-                <Route path="/blogs/:title" element={<Blog />}/>
-                <Route path="/blogs" element={<Blogs />}/>
-                <Route path="*" element={<Error />}/>
-                <Route path="/user" element={<User />}/>
-            </Routes>
-        </BrowserRouter>
+        <Index />
       </div>
 
     </>
