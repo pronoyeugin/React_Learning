@@ -51,6 +51,7 @@ import UseReducer from './UseReducer/index';
 import PropDriling from './PropDriling/Componet_1';
 import UserManagmentApp from './UserManagmentApp/index'
 import Index from './Pages';
+import JsonServer from './JsonServer/index';
 
 
 
@@ -267,6 +268,10 @@ function App() {
       <div className="component-section">
         <h5>React Routing</h5>
         <Index />
+      </div>
+
+      <div className="component-section">
+        <JsonServer />
       </div>
 
     </>
