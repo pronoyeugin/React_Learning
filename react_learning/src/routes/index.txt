@@ -1,0 +1,92 @@
+AI-First SaaS
+src/
+├── app/                     # App-level setup (Store, Router, Providers)
+├── shared/                  # Global reusable stuff
+│   ├── ui/                  # Buttons, Modals, Inputs (Design System)
+│   ├── lib/                 # Utility functions
+│   └── api/                 # Axios instances
+│
+├── features/                # 🌟 AI Core Features
+│   ├── chat/                # Chat window, Streaming logic, Prompts
+│   ├── history/             # Previous chats, Sidebar history
+│   ├── models/              # Model selection (GPT-4, Claude, etc.)
+│   └── billing/             # Subscription plans, Token usage metrics
+│
+├── pages/                   # Route components
+│   ├── ChatPage.jsx
+│   ├── PricingPage.jsx
+│   └── SettingsPage.jsx
+
+
+
+Enterprise Portals & Internal Tools (যেমন: CRM, HR Management)
+
+src/
+├── app/
+├── shared/
+│   ├── ui/                  # Enterprise Table, Date Picker, Forms
+│   └── hooks/               # useAuth, usePermission
+│
+├── features/                # 🌟 Business Logic
+│   ├── auth/                # Login, Roles (Admin, Manager, Employee)
+│   ├── employees/           # Employee list, Add/Edit user profile
+│   ├── analytics/           # Charts, KPIs, Reports
+│   └── permissions/         # Access control logic
+│
+├── layouts/                 # 🌟 Enterprise Layouts
+│   ├── DashboardLayout.jsx  # Sidebar + Topbar
+│   └── AuthLayout.jsx       # Login page layout
+│
+├── pages/                   # Routes (Dashboard, EmployeeList, Reports)
+
+
+FinTech & PayTech (যেমন: Stripe ড্যাশবোর্ড, PayPal)
+
+src/
+├── app/
+├── shared/
+│
+├── features/                # 🌟 Financial Features
+│   ├── kyc/                 # Identity verification forms, Document upload
+│   ├── transactions/        # Transaction list, Status tracking, Charts
+│   ├── payments/            # Payment gateway forms, Invoices
+│   └── security/            # 2FA setup, Session management
+│
+├── services/                # Critical for FinTech
+│   ├── paymentGateway.js    # Stripe/PayPal integration
+│   └── fraudDetection.js    # API calls for risk analysis
+│
+├── pages/                   # Dashboard, Wallet, Transfer, Profile
+
+
+HealthTech & MedTech (যেমন: Practo, Teladoc)
+
+src/
+├── app/
+├── shared/
+│
+├── features/                # 🌟 Healthcare Features
+│   ├── patients/            # Patient list, Medical history, Vitals
+│   ├── scheduling/          # Doctor appointment calendars, Slots
+│   ├── telemedicine/        # Video call UI, Chat with doctor
+│   └── prescriptions/       # Digital prescriptions, Medicine lists
+│
+├── services/                # APIs for EMR, Video (Twilio/Daily.co)
+│
+├── pages/                   # DoctorDashboard, PatientPortal, BookAppointment
+
+
+B2B & Vertical Marketplaces (যেমন: Alibaba, Faire)
+
+src/
+├── app/
+├── shared/
+│
+├── features/                # 🌟 B2B Features
+│   ├── catalog/             # Bulk product listing, Complex filters
+│   ├── rfq/                 # Request for Quotation logic (B2B specific)
+│   ├── checkout/            # Bulk order, Shipping calculation
+│   ├── invoices/            # Auto-generated invoices, Order history
+│   └── vendor/              # Seller dashboard, Inventory management
+│
+├── pages/                   # BuyerDashboard, SellerPortal, ProductPage

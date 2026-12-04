@@ -10,7 +10,7 @@ const Navbar = ({ isLoggedIn, setIsLoggedIn }) => {
             <NavLink to="/blogs" className="navlink" >Blogs</NavLink>
             <NavLink to="/user" className="navlink" >User</NavLink>
             <NavLink to="/addblog" className="navlink" >AddBlog</NavLink>
-            <div style={{ marginLeft: 'auto' }}> 
+            <div> 
               {isLoggedIn ? (
                 <button onClick={() => setIsLoggedIn(false)} style={{ padding: '5px 10px', cursor: 'pointer' }}>
                   Logout

@@ -1,0 +1,87 @@
+SPA (Single Page Application) - যেমন: Blog, Dashboard, Portfolio
+
+src/
+├── assets/                  # Images, Icons, Global CSS
+├── components/              # Global Reusable Components (Button, Input, Modal)
+│   ├── ui/                  # Basic UI elements
+│   └── layout/              # Navbar, Sidebar, Footer
+│
+├── features/                # Feature-based folders
+│   ├── posts/               # Blog Posts related
+│   │   ├── PostCard.jsx
+│   │   └── PostList.jsx
+│   └── auth/                # Login/Register related
+│       └── LoginForm.jsx
+│
+├── pages/                   # Route components (1 page = 1 folder/file)
+│   ├── Home.jsx
+│   ├── Dashboard.jsx
+│   └── Profile.jsx
+│
+├── hooks/                   # Custom Hooks (useAuth, useFetch)
+├── services/                # API calls (axios, fetch)
+│   └── api.js
+├── context/                 # React Context (ThemeContext, AuthContext)
+├── utils/                   # Helper functions (dateFormat.js, validators.js)
+├── routes/                  # React Router Configuration (AppRoutes.jsx)
+├── App.jsx
+└── main.jsx
+
+
+
+E-commerce (ই-কমার্স)
+
+src/
+├── assets/                  # Product images, Banners
+├── components/              # Global UI (Button, Rating, Breadcrumb)
+│
+├── features/                # 🌟 E-commerce specific features
+│   ├── cart/                # Cart Drawer, Cart Item, Cart State
+│   ├── products/            # Product Grid, Product Card, Filters
+│   ├── checkout/            # Checkout Form, Payment Gateway Integration
+│   ├── user/                # User Profile, Order History
+│   └── wishlist/            # Wishlist state and UI
+│
+├── pages/                   # Pages routing
+│   ├── HomePage.jsx
+│   ├── ProductDetailsPage.jsx
+│   ├── CartPage.jsx
+│   └── CheckoutPage.jsx
+│
+├── store/                   # Redux Toolkit / Zustand / Context
+│   ├── cartSlice.js
+│   └── userSlice.js
+│
+├── hooks/                   # Custom Hooks (useCart)
+├── services/                # APIs (productApi.js, orderApi.js)
+└── utils/                   # Currency formatter, discount calculator
+
+
+SaaS (Software as a Service) - যেমন: Project Management Tool, CRM
+
+src/
+├── components/              # Global UI (DataTable, Modal, Forms)
+│
+├── layouts/                 # 🌟 SaaS-এ লেআউট খুব গুরুত্বপূর্ণ
+│   ├── AuthLayout.jsx       # Login/Register এর জন্য (সাধারণত সাইডবার ছাড়া)
+│   └── DashboardLayout.jsx  # Main App (Sidebar, Topbar, Breadcrumbs)
+│
+├── features/                # 🌟 SaaS Specific Features
+│   ├── analytics/           # Charts, Reports, Metrics
+│   ├── billing/             # Subscription Plans, Invoices, Stripe Integration
+│   ├── team/                # Team Members, Roles & Permissions
+│   ├── settings/            # Profile Settings, Billing Settings
+│   └── onboarding/          # New User Onboarding Steps
+│
+├── pages/                   # Route Pages
+│   ├── Login.jsx
+│   ├── Register.jsx
+│   ├── Overview.jsx         # Main Dashboard
+│   ├── Billing.jsx
+│   └── Settings.jsx
+│
+├── hooks/                   # useAuth, usePermissions
+├── services/                # apiClient.js, stripeService.js
+├── store/                   # Global state (User session, Organization data)
+└── routes/                  # Protected & Public Routes Config
+
