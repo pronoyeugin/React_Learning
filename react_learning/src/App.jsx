@@ -52,6 +52,7 @@ import PropDriling from './PropDriling/Componet_1';
 import UserManagmentApp from './UserManagmentApp/index'
 import Index from './Pages';
 import JsonServer from './JsonServer/index';
+import ReactHelmet from './ReactHelmet/ReactHelmet';
 
 
 
@@ -273,6 +274,10 @@ function App() {
       <div className="component-section">
         <JsonServer />
       </div>
+
+    <div className='component-section'>
+      <ReactHelmet />
+    </div>
 
     </>
   );
