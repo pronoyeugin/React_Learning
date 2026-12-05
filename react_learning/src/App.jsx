@@ -53,7 +53,7 @@ import UserManagmentApp from './UserManagmentApp/index'
 import Index from './Pages';
 import JsonServer from './JsonServer/index';
 import ReactHelmet from './ReactHelmet/ReactHelmet';
-
+import ReactMemo from './ReactMemo/index';
 
 
 function Welcome2() {
@@ -275,9 +275,17 @@ function App() {
         <JsonServer />
       </div>
 
-    <div className='component-section'>
-      <ReactHelmet />
-    </div>
+      <div className='component-section'>
+        <ReactHelmet />
+      </div>
+
+      <div className='component-section'>
+        <ReactMemo />
+      </div>
+
+      <div className='component-section'>
+       
+      </div>
 
     </>
   );
