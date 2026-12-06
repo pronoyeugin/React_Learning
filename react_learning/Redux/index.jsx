@@ -1,3 +1,5 @@
+const { createStore } = require('redux');
+
 // defining constants for action types
 const INCREMENT = 'INCREMENT';
 const DECREMENT = 'DECREMENT';
@@ -56,13 +58,26 @@ const counterReducer = (state = initialCounterState, action) => {
     }
 }
 
+// create store
+const store = createStore(counterReducer);
+store.subscribe(() => 
+    console.log(store.getState())
+);
+
+// dispatch action
+store.dispatch(incrementCounter());
+
+store.dispatch(decrementCounter());
+
+
 
 // 1. State
 // 2. dispatch action
 // 3. reducer
-// 
+// store - getState(), dispatch(), subscribe()
 
 
 //INCREMENT COUNTER
 
 //DECREMENT COUNTER
+
