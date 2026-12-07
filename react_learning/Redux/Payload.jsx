@@ -34,9 +34,7 @@ const UserReducer = (state = initialState, action) => {
 }
 
 
-
 //store 
-
 const store = createStore(UserReducer);
 
 store.subscribe(() => {
