@@ -1,6 +1,5 @@
 const { createStore, combineReducers} = require('redux');
 
-
 //Products Constants
 const GET_PRODUCTS = 'GET_PRODUCTS'
 const ADD_PRODUCTS = 'ADD_PRODUCTS'
