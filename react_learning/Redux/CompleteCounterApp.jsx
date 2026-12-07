@@ -3,12 +3,13 @@
 // reduecer
 //store - 
 
-const { createSore, createStore } = require("redux");
+const { createStore } = require("redux");
 
 // constants
 const INCREMENT = 'INCREMENT'
 const DECREMENT = 'DECREMENT'
 const RESET = 'RESET'
+const INCREMENT_BY_VALUE = 'INCREMENT_BY_VALUE'
 
 const initialState = {
     count:0,
@@ -32,6 +33,13 @@ const resetCounterAction = () => {
     }
 }
 
+const incrementCounterByValue = (value) => {
+    return {
+        type: INCREMENT_BY_VALUE,
+        payload:value
+    }
+}
+
 // creating reducer
 const counterReducer = (state=initialState, action) => {
     switch (action.type){
@@ -50,6 +58,12 @@ const counterReducer = (state=initialState, action) => {
                 ...state,
                 count: 0
             };
+        case  INCREMENT_BY_VALUE :
+            return {
+                ...state,
+                count: state.count + action.payload,
+            };
+
         default:
             return state;
     }
@@ -63,11 +77,13 @@ store.subscribe(() => {
     console.log(store.getState());
 })
 
-store.dispatch(incrementCounterAction);
-store.dispatch(incrementCounterAction);
-store.dispatch(incrementCounterAction);
-store.dispatch(incrementCounterAction);
-store.dispatch(decrementCounterAction);
-store.dispatch(resetCounterAction);
-store.dispatch(incrementCounterAction);
+// store.dispatch(incrementCounterAction());
+// store.dispatch(incrementCounterAction());
+// store.dispatch(incrementCounterAction());
+// store.dispatch(incrementCounterAction());
+// store.dispatch(decrementCounterAction());
+// store.dispatch(resetCounterAction());
+store.dispatch(incrementCounterByValue(5));
+store.dispatch(incrementCounterByValue(10));
+
 
