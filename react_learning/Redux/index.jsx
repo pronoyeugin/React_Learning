@@ -66,7 +66,6 @@ store.subscribe(() =>
 
 // dispatch action
 store.dispatch(incrementCounter());
-
 store.dispatch(decrementCounter());
 
 
@@ -74,7 +73,7 @@ store.dispatch(decrementCounter());
 // 1. State
 // 2. dispatch action
 // 3. reducer
-// store - getState(), dispatch(), subscribe()
+// 4. store - getState(), dispatch(), subscribe()
 
 
 //INCREMENT COUNTER
