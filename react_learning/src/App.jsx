@@ -54,6 +54,7 @@ import Index from './Pages';
 import JsonServer from './JsonServer/index';
 import ReactHelmet from './ReactHelmet/ReactHelmet';
 import ReactMemo from './ReactMemo/index';
+import ReduxCounterApp from './ReduxCouterApp/Counter'
 
 
 function Welcome2() {
@@ -284,7 +285,7 @@ function App() {
       </div>
 
       <div className='component-section'>
-       
+        <ReduxCounterApp />
       </div>
 
     </>
