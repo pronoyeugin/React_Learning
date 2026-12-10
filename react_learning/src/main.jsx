@@ -4,13 +4,13 @@ import './index.css';
 import App from './App.jsx';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { Provider } from 'react-redux';
-import store  from './ReduxCouterApp/store';
+import store from './rootStore';
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
 
-    <Provider store={store}>
+     <Provider store={store}>
       <App />
     </Provider>
     
