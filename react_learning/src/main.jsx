@@ -4,7 +4,7 @@ import './index.css';
 import App from './App.jsx';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import { Provider } from 'react-redux';
-import store from './rootStore';
+import store from './app/store';
 
 
 createRoot(document.getElementById('root')).render(
