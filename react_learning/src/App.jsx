@@ -57,6 +57,7 @@ import ReactMemo from './ReactMemo/index';
 import ReduxCounterApp from './ReduxCouterApp/Counter'
 import ReduxTodoApp from './ReduxDataFetch/index'
 import CounterView from './ReduxToolKit/counterView'
+import PostsView from './ReduxToolKitDataFetch/postsView';
 
 
 function Welcome2() {
@@ -297,6 +298,10 @@ function App() {
       <div className='component-section'>
          <CounterView />
       </div>
+
+       <div className='component-section'>
+          <PostsView />
+       </div>
 
     </>
   );
