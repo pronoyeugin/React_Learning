@@ -23,3 +23,5 @@ export const counterSlice = createSlice({
 
 export const {increment, decrement, reset, increaseByAmount } = counterSlice.actions;
 export default counterSlice.reducer;
+
+// Redux dev tool extension for debug
