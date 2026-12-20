@@ -5,6 +5,7 @@ import UserDemo from './components/UserDemo';
 import DataFetch from './components/DataFetch';
 import Button from './components/Button';
 import Post from './components/Post';
+import ButtonStyle from './components/ButtonStyle';
 
 const user1 ={
     name:"Pronoy Eugin Khalko",
@@ -34,6 +35,10 @@ const users = [
   }
 ]
 
+const BtnStyle = {
+  backgroundColor: "green",
+   padding: "0.5rem"
+}
 
 function App() {
   
@@ -59,11 +64,12 @@ function App() {
       <div className="component-section">
         <h3>Children Props</h3>
         <Button>click me</Button>
-
-        
         <Post />
-
       </div>
+
+       <div className="component-section">
+          <ButtonStyle BtnStyle={BtnStyle}/>
+       </div>
 
     </>
   )
