@@ -2,7 +2,7 @@ import React from 'react';
 import './App.css'
 import User from "./components/User"
 import UserDemo from './components/UserDemo';
-
+import DataFetch from './components/DataFetch';
 
 const user1 ={
     name:"Pronoy Eugin Khalko",
@@ -49,7 +49,11 @@ function App() {
       <div className="component-section">
         <UserDemo users={users} />
       </div>
-      
+
+      <div className="component-section">
+          <DataFetch status="success" />
+      </div>
+
     </>
   )
 }
