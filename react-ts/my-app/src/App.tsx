@@ -2,6 +2,22 @@ import React from 'react';
 import './App.css'
 import User from "./components/User"
 
+
+
+const user1 ={
+    name:"Pronoy Eugin Khalko",
+    age:28,
+    isRegistered:true,
+    lang:["Bangla", "English"]
+}
+const user2 ={
+    nname:"John Doe",
+    age:40,
+    isRegistered:false,
+    lang:["English"]
+}
+
+
 function App() {
   
   return (
@@ -11,10 +27,9 @@ function App() {
       </div>
     
       <div className="component-section">
-        <User name="Pronoy Eugin Khalko" age={28} isRegistered={true} />
-        <User name="John Doe" age={40} isRegistered={false} />
+        <User user={user1} />
+        <User user={user2} />
       </div>
-      
       
     </>
   )
