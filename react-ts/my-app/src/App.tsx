@@ -1,7 +1,7 @@
 import React from 'react';
 import './App.css'
 import User from "./components/User"
-
+import UserDemo from './components/UserDemo';
 
 
 const user1 ={
@@ -17,6 +17,21 @@ const user2 ={
     lang:["English"]
 }
 
+const users = [
+  {
+    id: 101,
+    name: "Pronoy Eugin",
+    email:"pronoyeugin@gamil.com",
+    age: 28
+  },
+  {
+    id: 101,
+    name: "Alex Smith",
+    email:"alexsmith@gamil.com",
+    age: 35
+  }
+]
+
 
 function App() {
   
@@ -29,6 +44,10 @@ function App() {
       <div className="component-section">
         <User user={user1} />
         <User user={user2} />
+      </div>
+
+      <div className="component-section">
+        <UserDemo users={users} />
       </div>
       
     </>
