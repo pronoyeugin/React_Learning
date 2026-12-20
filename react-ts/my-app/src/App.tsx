@@ -3,6 +3,8 @@ import './App.css'
 import User from "./components/User"
 import UserDemo from './components/UserDemo';
 import DataFetch from './components/DataFetch';
+import Button from './components/Button';
+import Post from './components/Post';
 
 const user1 ={
     name:"Pronoy Eugin Khalko",
@@ -52,6 +54,15 @@ function App() {
 
       <div className="component-section">
           <DataFetch status="success" />
+      </div>
+
+      <div className="component-section">
+        <h3>Children Props</h3>
+        <Button>click me</Button>
+
+        
+        <Post />
+
       </div>
 
     </>

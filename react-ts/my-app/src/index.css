@@ -109,3 +109,12 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+
+.card {
+  background-color: bisque ;
+  border-radius: 0.5rem;
+  padding:0.5rem ;
+  margin: 1rem;
+  box-shadow: 0.1rem 0.1rem 0.1rem black;
+}
