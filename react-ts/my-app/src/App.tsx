@@ -1,4 +1,4 @@
-import React from 'react';
+import React,{useState} from 'react';
 import './App.css'
 import User from "./components/User"
 import UserDemo from './components/UserDemo';
@@ -40,8 +40,18 @@ const BtnStyle = {
    padding: "0.5rem"
 }
 
+type singleUsers = {
+  id: number,
+  name: string,
+}
+
 function App() {
   
+  const [singleUsers, setsingleUsers] = useState<singleUsers>({} as singleUsers);
+  const handleAddUser = () => {
+    setsingleUsers({id:101, name: "Pronoy"})
+  }
+
   return (
     <>
       <div className="component-section">
@@ -58,7 +68,7 @@ function App() {
       </div>
 
       <div className="component-section">
-          <DataFetch status="success" />
+        <DataFetch status="success" />
       </div>
 
       <div className="component-section">
@@ -67,9 +77,14 @@ function App() {
         <Post />
       </div>
 
-       <div className="component-section">
-          <ButtonStyle BtnStyle={BtnStyle}/>
-       </div>
+      <div className="component-section">
+        <ButtonStyle BtnStyle={BtnStyle}/>
+      </div>
+
+      <div className="component-section">
+          <button onClick={handleAddUser}>Add User</button>
+          <p>{singleUsers.name}</p>
+      </div>
 
     </>
   )
