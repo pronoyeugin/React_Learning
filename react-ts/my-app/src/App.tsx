@@ -8,6 +8,7 @@ import Post from './components/Post';
 import ButtonStyle from './components/ButtonStyle';
 import NewUser from './components/newUser';
 import UserForm from './components/UserForm';
+import Counter from './components/Counter';
 
 const user1 ={
     name:"Pronoy Eugin Khalko",
@@ -96,6 +97,9 @@ function App() {
           <UserForm />
       </div>
 
+       <div className="component-section">
+         <Counter />
+       </div>
     </>
   )
 }
