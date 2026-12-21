@@ -6,6 +6,7 @@ import DataFetch from './components/DataFetch';
 import Button from './components/Button';
 import Post from './components/Post';
 import ButtonStyle from './components/ButtonStyle';
+import NewUser from './components/newUser';
 
 const user1 ={
     name:"Pronoy Eugin Khalko",
@@ -84,6 +85,10 @@ function App() {
       <div className="component-section">
           <button onClick={handleAddUser}>Add User</button>
           <p>{singleUsers.name}</p>
+      </div>
+
+      <div className="component-section">
+        <NewUser />
       </div>
 
     </>
